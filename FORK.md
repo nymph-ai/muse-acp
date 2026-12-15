@@ -11,7 +11,7 @@ muse-acp from this fork's releases, not upstream's.
   commits on top of it. Every fork release is tagged on it.
 - `master` follows upstream and carries no fork commits.
 
-The fork's commits, oldest first (on v0.21.0; the refused-turn drive handover, BrokkAi/muse-acp#452, was
+The fork's commits, oldest first (on v0.29.0; the refused-turn drive handover, BrokkAi/muse-acp#452, was
 released upstream in v0.21.0 and dropped):
 
 | Change | Upstream pull |
@@ -29,7 +29,7 @@ upstream releases a change the fork carries, the rebase drops the fork's copy.
 ## Releases
 
 A fork release is tagged `v<upstream version>-<FORK_RELEASE>`, for example
-`v0.21.0-nymph.1`: the Cargo version stays upstream's, and the file
+`v0.29.0-nymph.1`: the Cargo version stays upstream's, and the file
 `FORK_RELEASE` holds the suffix. The release workflow is upstream's, aimed at
 this repository: pushing `fabric` runs the `ci` and `release` preflights, and
 pushing the tag at that commit publishes the six archives
